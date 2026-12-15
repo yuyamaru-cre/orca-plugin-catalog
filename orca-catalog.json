@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-catalog.v2.schema.json",
+  "catalogVersion": 2,
+  "name": "yuyamaru-cre Orca Plugins",
+  "owner": "yuyamaru-cre",
+  "plugins": [
+    {
+      "id": "yuyamaru-cre.agent-roles",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/yuyamaru-cre/orca-agent-roles.git",
+        "ref": "main"
+      },
+      "description": "Starts Orca workers with the agent, model, effort and fast setting chosen per role in Settings.",
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "ed82a52022581d1e1a52ef379b601c76b70e008d",
+          "contentHash": "77d6275783f0c1881ccffaa8469f05840a7c88cc8d21197a43a52e4eb4b8ac37",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Roles",
+          "contributes": [
+            { "kind": "panels", "name": "Agent Roles" },
+            { "kind": "hooks", "name": "agent.launch.before" }
+          ],
+          "capabilities": ["settings:own"],
+          "repository": "https://github.com/yuyamaru-cre/orca-agent-roles",
+          "updatedAt": "2026-12-13T19:48:48+09:00"
+        }
+      ]
+    }
+  ]
+}
