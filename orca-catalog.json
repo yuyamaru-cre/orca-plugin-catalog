@@ -14,6 +14,21 @@
       "description": "Starts Orca workers with the agent, model, effort and fast setting chosen per role in Settings.",
       "releases": [
         {
+          "version": "0.2.0",
+          "commit": "48f58ee7167eafae07779858003dd176e61d75ca",
+          "contentHash": "9d357a3f54bde2bc9c8537fe7a4680ba2cd2a2b1520238f0d934c78b26cdfeb3",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Roles",
+          "contributes": [
+            { "kind": "panels", "name": "Agent Roles" },
+            { "kind": "hooks", "name": "agent.launch.before" }
+          ],
+          "capabilities": ["settings:own"],
+          "repository": "https://github.com/yuyamaru-cre/orca-agent-roles",
+          "updatedAt": "2026-12-20T16:30:53+09:00"
+        },
+        {
           "version": "0.1.0",
           "commit": "ed82a52022581d1e1a52ef379b601c76b70e008d",
           "contentHash": "77d6275783f0c1881ccffaa8469f05840a7c88cc8d21197a43a52e4eb4b8ac37",
