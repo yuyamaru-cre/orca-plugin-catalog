@@ -2,29 +2,7 @@
 
 An [Orca](https://github.com/stablyai/orca) plugin catalog for yuyamaru-cre's plugins. Orca reads `orca-catalog.json` from this repository.
 
-| Plugin | Description |
-| --- | --- |
-| [Agent Roles](https://github.com/yuyamaru-cre/orca-agent-roles) (`yuyamaru-cre.agent-roles`) | Starts Orca workers with the agent, model, effort and fast setting chosen per role in Settings. |
-
-## Install
-
-1. Add the catalog:
-
-   ```sh
-   orca plugin catalog add yuyamaru-cre/orca-plugin-catalog
-   ```
-
-   Orca prints the catalog's fingerprint and asks you to re-run the command with `--approve <fingerprint>`.
-
-2. Install a plugin from it:
-
-   ```sh
-   orca plugin install yuyamaru-cre.agent-roles
-   ```
-
-   Re-run it with `--approve <fingerprint>` when Orca asks.
-
-Plugins installed from this catalog update automatically when a new release is listed.
+No plugins are currently listed.
 
 ## Publishing a new release
 
